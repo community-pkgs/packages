@@ -52,7 +52,6 @@ override_dh_installchangelogs:
 override_dh_installsystemd:
 	dh_installsystemd --package=valkey-server --name=valkey-server --no-enable --no-start
 	dh_installsystemd --package=valkey-server --name=valkey-server@ --no-enable --no-start
-	dh_installsystemd --package=valkey-sentinel --name=valkey-sentinel --no-enable --no-start
-	dh_installsystemd --package=valkey-sentinel --name=valkey-sentinel@ --no-enable --no-start
+	dh_installsystemd --package=valkey-sentinel --no-enable --no-start
 
 override_dh_auto_test:
